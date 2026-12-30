@@ -10,9 +10,16 @@ android {
     defaultConfig {
         applicationId = "com.devstream.calclogger"
         minSdk = 24
-        targetSdk = 34
+        targetSdk = 33
         versionCode = 1
         versionName = "1.0"
+    }
+
+    signingConfigs {
+        getByName("debug") {
+            enableV1Signing = true
+            enableV2Signing = true
+        }
     }
 
     compileOptions {
